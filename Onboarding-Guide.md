@@ -190,3 +190,26 @@ Further guidelines will be available via the code-review process and will be det
 Reference:
 - Sphinx http://www.sphinx-doc.org/en/stable/
 - Documenting Your Project Using Sphinx https://pythonhosted.org/an_example_pypi_project/sphinx.html
+
+General Python Reference
+------------------------
+
+For code contributors new to Python, there are many resources to quickly get up to speed.
+
+For books, we recommend anything by David Beazley, including:
+- Python Essential Reference (https://www.amazon.com/Python-Essential-Reference-David-Beazley/dp/0672329786)
+- Python Cookbook (https://www.amazon.com/gp/product/1449340377/)
+
+For online tutorials and videos, we recommend checking out https://pyvideo.org, especially any talks from a PyData or SciPy conference.
+
+Below are a sampling of relevant talks that you can find on PyVideo:
+- David Beazley — Keynote: Built in Super Heroes (https://youtu.be/lyDLAutA88s)
+- Raymond Hettinger — Modern Python Dictionaries (https://youtu.be/npw4s1QTmPg)
+- Raymond Hettinger — Beyond PEP 8 (https://youtu.be/wf-BqAjZb8M)
+- Raymond Hettinger — Transforming Code into Beautiful, Idiomatic Python (https://youtu.be/OSGv2VnC0go)
+- Raymond Hettinger — Dataclasses: The code generator to end all code generators (https://youtu.be/T-TwcmT6Rcw)
+- Jack Diederich — Stop Writing Classes (https://youtu.be/o9pEzgHorH0)
+- James Powell — So You Want to be a Python Expert?  (https://www.youtube.com/watch?v=cKPlPJyQrt4)
+- James Powell — Python Gone Bananas: Monkey Patching Isn't Monkey Business (https://www.youtube.com/watch?v=r5M_ZicS1is)
+- James Powell — The "NumPy" Approach (https://youtu.be/8jixaYxo6kA)
+- James Powell — Design Principles (https://youtu.be/bh8QVDaroYE)

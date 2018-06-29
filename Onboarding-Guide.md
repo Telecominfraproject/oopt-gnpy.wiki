@@ -60,6 +60,134 @@ Quick Start
 7. Run tests & ensure all pass.
 8. Submit pull request via Github.
 
+Setting Up Your Python Environment
+----------------------------------
+
+We *heavily* recommend the use of Anaconda for setting up your Python Environment. Anaconda is a Python distribution that includes up-to-date versions of all of the scientific computing libraries that are used in `gnpy`.
+
+This will greatly simplify management of your development environment, especially if you are a Windows user.
+
+To install Anaconda:
+1. Go to http://anaconda.com/downloads
+2. Download the *Python 3* version for your operating system
+3. Follow the instructions to install Anaconda
+4. (*NOTE*: On Linux and macOS, the last step of the install process will asked if you want to add Anaconda to your `$PATH`. You probably *do not* want this.)
+5. When using Anaconda for application development on Windows: use the special Anaconda Shell in your Start Menu. When using Anaconda for application development on Linux or macOS, either source the `activate` script in `anaconda/bin` or always specify the full path to the python binary you want. (See below for more details.)
+
+Notes on PATH, PYTHONPATH and Your Python Environment (Linux, macOS only)
+-------------------------------------------------------------------------
+
+On Linux and macOS, the location of command-line programmes is determined by an environmental variable called `$PATH`.
+
+```sh
+$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+```
+
+`$PATH` is a colon (:) separated list of directories. When you type a command at the prompt, your shell will look through these directories to find an executable file with that name. The `which` command indicates which executable file will be run when you type a command at the prompt.
+
+For example:
+
+```sh
+$ which python # where is Python located on my computer?
+/usr/bin/python
+$ python -V # what version of Python are you?
+Python 3.6.5
+``` 
+
+We can verify the above from within `python`:
+
+```py
+>>> from sys import executable # where is your executable located?
+>>> executable
+'/usr/bin/python'
+>>> from sys import version_info # what is your version?
+>>> version_info 
+sys.version_info(major=3, minor=6, micro=5, releaselevel='final', serial=0)
+```
+
+If you have Anaconda installed, you can specify whether to use the Anaconda Python in two ways. Either:
+1. Specify the full path to the Python binary
+2. "Activate" the environment
+
+Specifying the full path to the Python binary means typing `/path/to/anaconda/bin/python` instead of `python`:
+```sh
+$ which python # "system-level Python"
+/usr/bin/python
+$ python -V # an older version
+3.5.1
+$ python -c 'from sys import version_info; print(version_info)'
+sys.version_info(major=3, minor=5, micro=1, releaselevel='final', serial=0)
+$ which /path/to/anaconda/bin/python # "application-development Python" <- this is the one you want
+$ /path/to/anaconda/bin/python -V # the latest version
+3.6.5
+$ /path/to/anaconda/bin/python -c 'from sys import version_info; print(version_info)'
+sys.version_info(major=3, minor=6, micro=5, releaselevel='final', serial=0)
+```
+
+Activating the Anaconda environment can save you some typing. At your shell, use `source /path/to/anaconda/bin/activate` to activate the environment. When you activate the environment, it makes your default Python the Anaconda Python for the duration of that shell.
+
+```sh
+$ which python # before
+/usr/bin/python
+$ source /path/to/anaconda/bin/activate # activate Anaconda Python
+(base) $ which python # after
+/path/to/anaconda/bin/python
+$ source /path/to/anaconda/bin/deactivate # deactivate Anaconda Python
+$ which python # back to normal
+/usr/bin/python
+```
+
+It is not unusual to have multiple versions of Python installed on your computer at the same time.
+
+*In fact, this is preferrable.* On operating systems such as Ubuntu Linux, the "system-leve" Python installation is needed to run core functionality for the operating system, such as the package manager. Your application development should not interfere with this system-level operation. Your application development environment should be isolated. This is why we recommend the use of Anaconda: Anaconda installs an isolated applciation development environment onto your computer that allows you to use the most up-to-date versions of the libraries in a safe and predictable fashion.
+
+When importing a library in Python, Python checks its own library path. This is available from within a Python interpreter with the `sys.path` variable.
+
+```py
+>>> from sys import path
+>>> path
+['', '/usr/lib/python36.zip', '/usr/lib/python3.6', '/usr/lib/python3.6/lib-dynload', '/usr/lib/python3.6/site-packages', '/usr/lib/python3.6/site-packages/linkgrammar']
+```
+
+According to the above, when we try to import a module like `math` or `matplotlib`, Python will search for that module in above locations. *NOTE:* the first entry in the path (`''`) means the *current working directory.*
+
+When you install `gnpy` using `python setup.py install`, it will be installed to the `site-packages/` directory. To verify that an installation was correct, you can do the following in your shell:
+
+```sh
+$ python -c 'import gnpy'
+``` 
+
+If you successfully installed `gnpy` using `python setup.py install` and you see an `ImportError` when trying the above, that typically means:
+> you have multiple installations of Python on your computer (e.g., one version for system software, one version for application development), and you did not install `gnpy` to the Python you're looking at currently.
+
+*Make sure you are installing `gnpy` to the same Python environment that you are using for development, testing, or production use.*
+
+You may not want to constantly `python setup.py install` `gnpy` every time you make a change when you are actively developing features. If you are actively developing `gnpy`, then you can use the `PYTHONPATH` environment variable to simplify your work.
+
+Without PYTHONPATH:
+
+```py
+>>> from sys import path
+>>> path # Python will look in the install directories to find `gnpy`
+['', '/path/to/anaconda/lib/python36.zip', '/path/to/anaconda/lib/python3.6', '/path/to/anaconda/lib/python3.6/lib-dynload', '/path/to/anaconda/lib/python3.6/site-packages']
+```
+
+Setting PYTHONPATH:
+
+```sh
+$ which python # check that we're using the right Python
+/path/to/anaconda/bin/python
+$ PYTHONPATH=/path/to/oopt-gnpy/gnpy python # tell Python to use the code from your git clone
+```
+
+Using PYTHONPATH:
+```py
+>>> from sys import path
+>>> path # Python will first look in the git clone directory for `gnpy`
+['', '/path/to/oopt-gnpy/gnpy', '/path/to/anaconda/lib/python36.zip', '/path/to/anaconda/lib/python3.6', '/path/to/anaconda/lib/python3.6/lib-dynload', '/path/to/anaconda/lib/python3.6/site-packages']
+```
+
 Code Review & Pull Request Practices
 ------------------------------------
 

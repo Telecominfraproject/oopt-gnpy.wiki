@@ -42,7 +42,7 @@ We require the following baseline software dependencies for development and depl
 - numpy 1.1x (or later)
 - scipy 1.x (or later)
 
-/We may closely track versions of Python, numpy, and scipy. We will maintain a document of potential backwards-incompatibilities./
+*We may closely track versions of Python, numpy, and scipy. We will maintain a document of potential backwards-incompatibilities.*
 
 We support & encourage software dependency management via:
 - [Anaconda](http://www.anaconda.com/download/)

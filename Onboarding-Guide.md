@@ -196,7 +196,7 @@ Code contributors will *not* be allowed to push directly to this repo. Changes t
 The purpose of our repository is *not* to reflect the development process. Instead, it is to reflect how the software transitions from working state to working state while managing internal and external dependencies.
 
 Pull requests must satisfy the following conditions:
-- must be rebased into logical commits (i.e., squash commits into those which isolate individual features or changes made, rather than the development process itself. *No* "typo" commits.)
+- to the best of your ability, rebase into logical commits (i.e., squash commits into those which isolate individual features or changes made, rather than the development process itself. *No* "typo" commits.)
 - where possible, must transition the repository from working state to working state.
 - if they affect existing functionality, must include amendments to all affected tests.
 - if they introduce new functionality, must include corresponding tests.

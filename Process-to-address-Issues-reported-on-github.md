@@ -7,8 +7,10 @@ _(Review time until 2018-07-05)_
 The PSE Team invites every user to provide feedback and report issues by opening an issue in github. The Coders team is working to address those issues in a timely manner. The team is targeting to address issues within 1 week after assignment, establishing the following process. 
 1. Regularly review list of open issues at each weekly coders call so that
    - New issues will be labeled (prioritized) and assigned to coders during the call
-   - Issues that have been addressed will be closed
    - Broader issues will be broken up into smaller ones and assigned
+   - Issues that have been addressed will be closed 
+   - When closing an issue, we will add a statement how the issue has been addressed or why it had been rejected
+
 2. Priority is spent on issues affecting users of the code:
    - Prio-1: Bugs found in master branch
    - Prio-2: Bugs found in Development branch

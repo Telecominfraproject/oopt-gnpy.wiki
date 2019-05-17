@@ -140,7 +140,7 @@ $ which python # back to normal
 
 It is not unusual to have multiple versions of Python installed on your computer at the same time.
 
-*In fact, this is preferrable.* On operating systems such as Ubuntu Linux, the "system-leve" Python installation is needed to run core functionality for the operating system, such as the package manager. Your application development should not interfere with this system-level operation. Your application development environment should be isolated. This is why we recommend the use of Anaconda: Anaconda installs an isolated applciation development environment onto your computer that allows you to use the most up-to-date versions of the libraries in a safe and predictable fashion.
+*In fact, this is preferrable.* On operating systems such as Ubuntu Linux, the "system-level" Python installation is needed to run core functionality for the operating system, such as the package manager. Your application development should not interfere with this system-level operation. Your application development environment should be isolated. This is why we recommend the use of Anaconda: Anaconda installs an isolated application development environment onto your computer that allows you to use the most up-to-date versions of the libraries in a safe and predictable fashion.
 
 When importing a library in Python, Python checks its own library path. This is available from within a Python interpreter with the `sys.path` variable.
 
@@ -210,7 +210,7 @@ The following users will have the authority to approve pull requests and tag rel
 
 The above set of code reviewers has been chosen to provide subject matter expertise in each area involved in `gnpy` (software development, physical simulation & modelling, and industry optical engineering.) The above set of code reviewers is subject to change.
 
-Pull requests will be accepted via a consensus model, with agreemnet of all reviewing parties above, (understanding that reviewing responsibilities will often be delegated for efficiency.)
+Pull requests will be accepted via a consensus model, with agreement of all reviewing parties above, (understanding that reviewing responsibilities will often be delegated for efficiency.)
 
 Git commit messages will be encouraged to follow the "seven rules of great Git commit messages":
 - Separate subject from body with a blank line
@@ -307,7 +307,7 @@ Documentation
 We will adopt Sphinx for documentation: http://www.sphinx-doc.org/en/stable/
 
 We will provide three forms of documentation:
-- adhoc text or Sphinx-structured text in function, class, and module `docstrings` for API-level documentation
+- ad-hoc text or Sphinx-structured text in function, class, and module `docstrings` for API-level documentation
 - Sphinx-structured text in a docs/ folder in the repository for supplementary (theoretical, architectural, or non-specific-code-related) documentation
 - pages in the Github wiki (such as this one)
 

@@ -206,7 +206,7 @@ Pull requests must satisfy the following conditions:
 - must comport with branching strategy detailed below.
 
 The following users will have the authority to approve pull requests and tag releases:
-- [James Powell](http://github.com/dutc) (Telecom Infra Project)
+- [Jan Kundrat](http://github.com/jktjkt) (Telecom Infra Project)
 
 The above set of code reviewers has been chosen to provide subject matter expertise in each area involved in `gnpy` (software development, physical simulation & modelling, and industry optical engineering.) The above set of code reviewers is subject to change.
 

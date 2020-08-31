@@ -54,11 +54,11 @@ Quick Start
 2. Join the OOPT mailing list:
    [[link needed]]
 3. Fork this repository & clone locally.
-4. Run `pip install -r requirements_dev.txt` to install all necessary dependencies.
+4. Install as [outlined in the docs](https://gnpy.readthedocs.io/en/master/install.html#installing-the-python-package)
 5. Run tests to set baseline.
 6. Make code changes.
 7. Run tests & ensure all pass.
-8. Submit pull request via Github.
+8. Submit [patches to Gerrit](https://review.gerrithub.io/Documentation/intro-gerrit-walkthrough-github.html) (or, if you cannot do that, submit a pull request via Github).
 
 Setting Up Your Python Environment
 ----------------------------------
@@ -191,7 +191,7 @@ Using PYTHONPATH:
 Code Review & Pull Request Practices
 ------------------------------------
 
-Code contributors will *not* be allowed to push directly to this repo. Changes to this repo must be made via pull request.
+Code contributors will *not* be allowed to push directly to this repo. Changes to this repo must be made via [patches on GerritHub](https://review.gerrithub.io/Documentation/intro-gerrit-walkthrough-github.html), or, if a contributor has trouble working with Gerrit, via a GitHub pull request.
 
 The purpose of our repository is *not* to reflect the development process. Instead, it is to reflect how the software transitions from working state to working state while managing internal and external dependencies.
 

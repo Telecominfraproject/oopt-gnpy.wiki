@@ -23,7 +23,7 @@ In such context we can identify three main phases for the successful testing act
 
 Relatively to the last point, the configuration of the remote setup should be defined case by case depending on the equipment available. However, since a figure is more effective than 100 words, let us refer to Fig.1 representing a typical use-case:
 
-### FIXME image
+![u14FSr](https://user-images.githubusercontent.com/2631925/114901032-b2b9fd00-9e14-11eb-805d-f32235bb6c97.png)
 
 Basically, the smart PhD student from Politecnico di Torino needs to access the testing setup in order to:
 

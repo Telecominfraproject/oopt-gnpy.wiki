@@ -24,7 +24,7 @@ In the IETF CCAMP WG, the penalty is determined as a function of:
 
 This appears to originate [in a PR from Esther](https://github.com/ietf-ccamp-wg/draft-ietf-ccamp-optical-impairment-topology-yang/pull/35). However, Esther does not remember the reason why CD and PMD were combined together in this way. At the TIP OOPT PSE we have limited understanding of DSP performance, but it struck some of us as odd that combining CD+PMD is needed (at least for some vendors), but PMD and PDL are apparently always independent.
 
-In response to this concern, a case was made that vendors are free to provide "CCAMP-formatted data" which only provide penalty for CD=x, PMD=0 and CD=0, PMD=y (in other words, just the "on axes" values for this 2D function). However, if GNPy wants to reuse the CCAMP model, we will require a well-defined semantics on how to interpret these data. In effect, the CCAMP model *requires* that a number of data points is always defined in order to be able to properly interpolate the data. For example, the OpenROADMv5 performance of a 400Gmode would be defined like this (each `🔴` represents a data point for which the penalty contribution must be explicitly provided):
+In response to this concern, a case was made that vendors are free to provide "CCAMP-formatted data" which only provide penalty for CD=x, PMD=0 and CD=0, PMD=y (in other words, just the "on axes" values for this 2D function). However, if GNPy wants to reuse the CCAMP model, we will require a well-defined semantics on how to interpret these data. In effect, the CCAMP model *requires* that a number of data points is always defined in order to be able to properly interpolate the data. For example, the OpenROADMv5 performance of a 400Gmode would be defined like this (each dot represents a data point that is required; the red ones `🔴` are those which are explicitly mentioned in the MSA, while the blue ones `🔵` are those which are required so that the interpolation provides meaningful results):
 
 ```
         0 ps/nm       4000 ps/nm                     12000 ps/nm
@@ -34,13 +34,13 @@ In response to this concern, a case was made that vendors are free to provide "C
  0 ps -->  🔴------------🔴--------------------------------🔴-------------> CD
            |
            |
-10 ps -->  🔴            🔴                                🔴
+10 ps -->  🔴            🔵                                🔵
            |
            |
            |
            |
            |
-30 ps -->  🔴            🔴                                🔴
+30 ps -->  🔴            🔵                                🔵
            |
            |
            v
@@ -63,3 +63,7 @@ If CCAMP used a simpler model which tracks CD and PMD separately, we would requi
 
    🔴--------🔴----------------🔴------> PMD
 ```
+- Can someone from CCAMP clarify why CD and PMD were combined?
+- Can the vendor who originally proposed this idea provide more details?
+- What is the typical accuracy improvement compared to providing the CD and PMD separately?
+- Has someone confirmed that the CD+PMD combination provides the largest accuracy improvement compared to other combination of parameters, e.g., that CD+PMD brings a greater improvement compared to, say, a combination of PMD+PDL?

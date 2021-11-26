@@ -15,7 +15,7 @@ The OpenROADM MSA v5 defines the following list of contributing factors to these
 - presence of other channels (filterless Drop)
 - crosstalk from other channels at a filterless Drop
 
-All of these eight sources are tracked individually. If the CD imposes a penalty of 1dB and the PMD imposes a penalty of 1.2dB, the resulting penalty is 1.7dB. There's no way to say that the penalty is different than a simple sum of all individual contributors.
+All of these eight sources are tracked individually. If the CD imposes a penalty of 1dB and the PMD imposes a penalty of 1.2dB, the resulting penalty is 2.2dB. There's no way to say that the penalty is different than a simple sum of all individual contributors.
 
 In the IETF CCAMP WG, the penalty is determined as a function of:
 
@@ -24,7 +24,7 @@ In the IETF CCAMP WG, the penalty is determined as a function of:
 
 This appears to originate [in a PR from Esther](https://github.com/ietf-ccamp-wg/draft-ietf-ccamp-optical-impairment-topology-yang/pull/35). However, Esther does not remember the reason why CD and PMD were combined together in this way. At the TIP OOPT PSE we have limited understanding of DSP performance, but it struck some of us as odd that combining CD+PMD is needed (at least for some vendors), but PMD and PDL are apparently always independent.
 
-In response to this concern, a case was made that vendors are free to provide "CCAMP-formatted data" which only provide penalty for CD=x, PMD=0 and CD=0, PMD=y (in other words, just the "on axes" values for this 2D function). However, if GNPy wants to reuse the CCAMP model, we will require a well-defined semantics on how to interpret these data. In effect, the CCAMP model *requires* that a number of data points is always defined in order to be able to properly interpolate the data. For example, the OpenROADMv5 performance of a 400Gmode would be defined like this (each dot represents a data point that is required; the red ones `🔴` are those which are explicitly mentioned in the MSA, while the blue ones `🔵` are those which are required so that the interpolation provides meaningful results):
+In response to this concern, a case was made that vendors are free to provide "CCAMP-formatted data" which only provide penalty for CD=x, PMD=0 and CD=0, PMD=y (in other words, just the "on axes" values for this 2D function). However, if GNPy wants to reuse the CCAMP model, we will require a well-defined semantics on how to interpret these data. In effect, using the CCAMP way, GNPy *requires* that a number of data points is always defined in order to be able to properly interpolate the data. For example, the OpenROADMv5 performance of a 400Gmode would be defined like this (each dot represents a data point that is required; the red ones `🔴` are those which are explicitly mentioned in the MSA, while the blue ones `🔵` are those which are required so that the interpolation provides meaningful results):
 
 ```
         0 ps/nm       4000 ps/nm                     12000 ps/nm

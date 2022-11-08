@@ -26,4 +26,4 @@ GitHub Actions also build and upload a Docker image:
 - one per each push, tagged as `master` and as a specific commit ID, such as `v2.3.1-27-g88e2a0c7`
 - one for each release, such as `v2.3.1`
 
-The uploads go to the `telecominfraproject` organization, but the service token was issues via the `jktjkt` account.
+The uploads go to the `telecominfraproject` organization, but the service token was issued via the `jktjkt` account.

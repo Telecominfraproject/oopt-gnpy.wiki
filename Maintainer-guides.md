@@ -1,5 +1,25 @@
 # Information for GNPy maintainers
 
+## Development tips & tricks
+
+### Linters
+
+The coding style we're using is checked and semi-enforced by a linter CI job.
+In order to reproduce that locally, use `flake8`.
+In case it keeps warning about 80-chars per line, make it load its options from `tox.ini`, i.e., `flake8 --config tox.ini` (but that should be the default today).
+
+However, we still have plenty of warnings in the code base, so it makes sense to only perform a linter check on the *changed* content.
+This filtering is not foolproof because sometimes a change of line A results in a warning on line B (think of unused imports), but it's a useful tool.
+It works roughly like this:
+```bash
+# check the uncommited, unstaged changes
+git diff | flake8 --diff
+
+# check stuff against upstream's master branch
+git diff origin/master..HEAD | flake8 --diff
+```
+
+
 ## Hosted services
 
 When @jktjkt gets run over by a bus, the show should go on.

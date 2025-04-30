@@ -1,4 +1,11 @@
 # calls minutes
+## 2024-04-30
+### attending:
+Renato, giacomo, vitorio, Esther
+### Discussions and action items
+- discussion with Teraflow. could be good to connect to TransportPCE as well
+- variable load case
+
 ## 2024-04-10
 ### attending:
 Andrea, Renato, giacomo, vitorio, gert, Kevin, Esther

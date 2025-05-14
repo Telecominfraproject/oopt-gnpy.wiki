@@ -1,12 +1,20 @@
 # calls minutes
-## 2024-04-30
+
+## 2025-05-14
+### attending:
+Renato, giacomo, Andrea, vitorio, Esther
+### Discussions and action items
+- API: exploring capability of swagger and finalizing some documentation
+- variable load case: prez from Andrea
+
+## 2025-04-30
 ### attending:
 Renato, giacomo, vitorio, Esther
 ### Discussions and action items
 - discussion with Teraflow. could be good to connect to TransportPCE as well
 - variable load case
 
-## 2024-04-10
+## 2025-04-10
 ### attending:
 Andrea, Renato, giacomo, vitorio, gert, Kevin, Esther
 ### Discussions and action items

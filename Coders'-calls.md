@@ -3,7 +3,7 @@
 
 ## 2025-05-21
 ### attending:
-Renato, bruno, abhishek, toshisawa, Andrea, vittorio, Esther, gert
+Renato, vittorio, Esther, abhishek, toshimasa, adrea, gert, bruno,
 ### Discussions and action items
 - api: review of patches. next work will be on a possible endpoint for autodesign
 - review of 2 recent dicussions: on the usage of specrrum, on network autodesign. The last one shows the documentation needs improvement en autodesign be more flexible with parametrize ref span loss

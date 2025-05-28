@@ -1,12 +1,19 @@
 # calls minutes
 
+## 2025-05-28
+### attending:
+Renato, vittorio, Esther, bruno, Giacomo
+### Discussions and action items
+- headers in all file + Authors.
+- eta use in autodesign : OK for Giacomo, reuse the science utils
+- question on other params in API content: add extra_configs, extra_equptemnt, sim-params, and other arguments
 
 ## 2025-05-21
 ### attending:
 Renato, vittorio, Esther, abhishek, toshimasa, adrea, gert, bruno,
 ### Discussions and action items
 - api: review of patches. next work will be on a possible endpoint for autodesign
-- review of 2 recent dicussions: on the usage of specrrum, on network autodesign. The last one shows the documentation needs improvement en autodesign be more flexible with parametrize ref span loss
+- review of 2 recent dicussions: on the usage of spectrum, on network autodesign. The last one shows the documentation needs improvement en autodesign be more flexible with parametrize ref span loss
 - review of backlog items and discussions
 
 ## 2025-05-14

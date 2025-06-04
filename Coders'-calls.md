@@ -1,5 +1,12 @@
 # calls minutes
 
+## 2025-06-04
+### attending:
+Renato, Vittorio, Esther, Bruno, Giacomo
+### Discussions and action items
+- review of patches: the work on yang is disrupting user experience and may justify to jump on v3.0
+- review on the slides for PSE webinar
+
 ## 2025-05-28
 ### attending:
 Renato, vittorio, Esther, bruno, Giacomo

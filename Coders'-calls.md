@@ -1,6 +1,6 @@
 # calls minutes
 
-## 2025-06-
+## 2025-06-11
 ### attending:
 Renato, Vittorio, Esther, Giacomo, Andrea, giusi
 ### Discussions and action items

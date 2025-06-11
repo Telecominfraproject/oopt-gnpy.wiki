@@ -1,5 +1,12 @@
 # calls minutes
 
+## 2025-06-
+### attending:
+Renato, Vittorio, Esther, Giacomo, Andrea, giusi
+### Discussions and action items
+- yang utils: provide output in the format of what the user used as input
+- api: esther needs to adapt yangs and create a new yang for the api input and output.
+
 ## 2025-06-04
 ### attending:
 Renato, Vittorio, Esther, Bruno, Giacomo

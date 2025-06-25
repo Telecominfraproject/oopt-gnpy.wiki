@@ -1,5 +1,13 @@
 # calls minutes
 
+## 2025-06-25
+### attending:
+renato, esther, giusi, vitorio, bruno
+
+### Discussions and action items
+- extra_config out of json-io should not be path! Esther to correct
+
+
 ## 2025-06-11
 ### attending:
 Renato, Vittorio, Esther, Giacomo, Andrea, giusi

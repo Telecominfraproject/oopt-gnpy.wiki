@@ -2,10 +2,12 @@
 
 ## 2025-06-25
 ### attending:
-renato, esther, giusi, vitorio, bruno
+renato, esther, giusi, vitorio, bruno, Andrea
 
 ### Discussions and action items
 - extra_config out of json-io should not be path! Esther to correct
+- link to the workshop slides : in the documentation ?, the recording ?
+- discussion on units of PMD. Bruno noticed some inconsitencies in param.. needs investigation
 
 
 ## 2025-06-11

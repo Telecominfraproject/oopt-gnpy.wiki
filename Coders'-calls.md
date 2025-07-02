@@ -1,9 +1,15 @@
 # calls minutes
 
+## 2025-07-02
+### attending:
+renato, esther, giusi, vitorio, Andrea
+### Discussions and action items
+- documentation missing for DGT , ripple, ... to populate advanced_config model.  - > need to improve and put in a single place.
+
+
 ## 2025-06-25
 ### attending:
 renato, esther, giusi, vitorio, bruno, Andrea
-
 ### Discussions and action items
 - extra_config out of json-io should not be path! Esther to correct
 - link to the workshop slides : in the documentation ?, the recording ?

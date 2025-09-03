@@ -1,5 +1,26 @@
 # calls minutes
 
+## 2025-09-03
+### attending
+Giacomo, Vitorio, Filip, renato, Esther
+### Discussions and action items
+- merging the patches, Renato checks the patch on openpyxl on his Mac. Ask some one that use xls file to test the patch.
+- Github Discussions items: 
+   - on advanced model: Renato investigated and created some workflow and script to create the nf fit coefficient
+   - interstage loss: Esther to answer
+   - gnpy.app : Esther to answer
+- Github issues:
+   - self.estimated_gain is not defined in RamanFiber #536: was answered but this needs some documentation improvement.
+
+## 2025-08-27
+### attending:
+renato, esther, Vitorio, Andrea, Giacomo
+### Discussions and action items
+- the utf \u2192 string is causing issues on MacOS: the group agreed to replace it with "->"
+- next release will be 3.0. we will take this opportunity to change center frequency start to 0 (issue #449
+and naming for frequency borders of amplifiers (idea is to match with some standard names)
+
+
 ## 2025-07-02
 ### attending:
 renato, esther, giusi, vitorio, Andrea

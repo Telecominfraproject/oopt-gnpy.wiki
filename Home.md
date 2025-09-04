@@ -1,4 +1,4 @@
 Welcome to the gnpy wiki!
 
-- coders' calls minutes
+- [Coders' calls minutes](https://github.com/Telecominfraproject/oopt-gnpy/wiki/Coders'-calls)
 - coders onboarding

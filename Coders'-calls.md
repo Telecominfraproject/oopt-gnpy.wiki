@@ -1,3 +1,5 @@
+Coders call calendar: https://telecominfraproject.github.io/oopt-gnpy/calendar.html
+
 # calls minutes
 
 ## 2025-09-03

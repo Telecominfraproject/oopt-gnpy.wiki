@@ -2,6 +2,18 @@ Coders call calendar: https://telecominfraproject.github.io/oopt-gnpy/calendar.h
 
 # calls minutes
 
+## 2025-09-17
+### attending
+Giacomo, Vittorio, Filip, renato, Andrea, Esther
+### Discussions and action items
+- quick review of issues and discussion items: 
+  - action pending for Esther to answer (https://github.com/Telecominfraproject/oopt-gnpy/discussions/531 and https://github.com/Telecominfraproject/oopt-gnpy/discussions/534) 
+  - for Andrea and Renato (on amplifiers advante type data preparation https://github.com/Telecominfraproject/oopt-gnpy/discussions/530)
+  - Esther : patch needed for issues #537, documentation for issue  #536
+  - esther: clean the issues as much as possible
+- next release: we wanted to have a 3.0 but too short time to handle non backwrd compatible changes on frequency definition before ECOC we wanted to add in this release. decision to make a 2.13 with all the patches that are ready. Esther waits for comments/change requests by the end of next week before merging and releasing.
+
+
 ## 2025-09-03
 ### attending
 Giacomo, Vitorio, Filip, renato, Esther

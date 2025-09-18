@@ -8,3 +8,12 @@
 * New Feature: multiband Amp and  DGN approx. (Andrea D'Amico - NEC Labs America)
 * Sample exercise (Sai Kishore Bhyri - Nokia)
 * Open Discussion
+
+
+# 2022 GNPY hands on tutorial on Raman amplification
+
+https://vimeo.com/713469115
+
+# 2021 GNPy public webinar
+
+https://vimeo.com/513887171

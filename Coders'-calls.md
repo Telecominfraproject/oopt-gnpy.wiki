@@ -1,5 +1,7 @@
 Coders call calendar: https://telecominfraproject.github.io/oopt-gnpy/calendar.html
 
+Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
+
 # calls minutes
 
 ## 2025-09-17

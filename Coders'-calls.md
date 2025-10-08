@@ -5,9 +5,9 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 # calls minutes
 
 ## 2025-10-08
-### attending
 ### Discussions and action items
 - integration of v2.13 in api
+- questions on Hamze simulation that do not behave as expected. Hanze will post the set so that we can investigate. 
 
 ## 2025-09-17
 ### attending

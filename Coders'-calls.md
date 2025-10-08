@@ -4,6 +4,11 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2025-10-08
+### attending
+### Discussions and action items
+- integration of v2.13 in api
+
 ## 2025-09-17
 ### attending
 Giacomo, Vittorio, Filip, renato, Andrea, Esther

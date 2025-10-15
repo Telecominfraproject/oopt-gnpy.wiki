@@ -4,6 +4,10 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2025-10-15
+### Discussions and action items
+- a github project has been set up to manage issues and work progress
+
 ## 2025-10-08
 ### Discussions and action items
 - integration of v2.13 in api

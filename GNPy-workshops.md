@@ -13,6 +13,8 @@
 
 [GNPy public workshop June 18, 2025 Recording](https://telecominfraproject.zoom.us/rec/share/EtKqnM76Mhh8-7bJypoOGmburC2wBe4Mrdo7j17T22VzQwY3l-6kDwWd2goi6eM0.D8iZhrJihP4rIkbe?startTime=1750249847000)
 
+Passcode: 47ScX80=
+
 # 2022 GNPY hands on tutorial on Raman amplification
 
 https://vimeo.com/713469115

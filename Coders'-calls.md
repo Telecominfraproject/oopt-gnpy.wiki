@@ -4,6 +4,10 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2025-10-29
+### Discussions and action items
+- discussion regarding tilt +1 bug
+
 ## 2025-10-15
 ### Discussions and action items
 - a github project has been set up to manage issues and work progress

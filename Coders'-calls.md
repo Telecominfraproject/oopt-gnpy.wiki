@@ -4,6 +4,12 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2025-11-12
+### Discussions and action items
+- project does not seem visible by everybody - > esther needs to solve this.
+- issue with environment system, because of non allowed writing files in windows, running pytest fails. Giacomo propose a change to be independnant on the system.
+- new issue on how-to-use: -> esther
+
 ## 2025-10-29
 ### Discussions and action items
 - discussion regarding tilt +1 bug

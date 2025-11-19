@@ -4,6 +4,14 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2025-11-19
+### Discussions and action items
+- issues: #544 and #545 and #547 still pending. Filip will adress #547
+- rx_penalty under preparation. penalty calculation may miss the dependance on received SNR value. To be discussed on a coming call.
+- discussion on tilt target issue (#471): Andrea is preparing a quick fix
+- discussion on multiband and in particular S band simulation... 
+- bug found on lod_coeff rounding in element: leads to an error when loss_coef is defined as a vector: issue to be opened.  
+
 ## 2025-11-12
 ### Discussions and action items
 - project does not seem visible by everybody - > esther needs to solve this.

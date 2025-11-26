@@ -4,6 +4,13 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2025-11-26
+### Discussions and action items
+- rx_power: handling the ranges is OK, but penalties should be computed as SNR (like tx_osnr) and not as penalty added on received OSNR 
+- libyang: issues with python3.13 ! 
+- api: question
+
+
 ## 2025-11-19
 ### Discussions and action items
 - issues: #544 and #545 and #547 still pending. Filip will adress #547

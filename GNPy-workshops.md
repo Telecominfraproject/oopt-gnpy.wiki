@@ -9,11 +9,15 @@
 * Sample exercise (Sai Kishore Bhyri - Nokia)
 * Open Discussion
 
-# Video recording
+## Video recording
 
 [GNPy public workshop June 18, 2025 Recording](https://telecominfraproject.zoom.us/rec/share/EtKqnM76Mhh8-7bJypoOGmburC2wBe4Mrdo7j17T22VzQwY3l-6kDwWd2goi6eM0.D8iZhrJihP4rIkbe?startTime=1750249847000)
 
 Passcode: 47ScX80=
+
+## Material
+
+[GNPy Public Workshop 2025.pdf](https://github.com/user-attachments/files/23816399/GNPy.Public.Workshop.2025.pdf)
 
 # 2022 GNPY hands on tutorial on Raman amplification
 

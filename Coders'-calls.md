@@ -4,6 +4,13 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-01-21
+### Discussions and action items
+- one issue left to answer
+- 2 patches still need a review (Andrea and Renato)
+- esther to add the pep8 job
+- esther to update all dependencies (breaking change)
+
 ## 2026-01-14
 ### Discussions and action items
 - 2 issues : AP Esther to review on fiber loss coef and explain

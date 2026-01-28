@@ -4,6 +4,13 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-01-28
+### Discussions and action items
+- oopt-gnpy-libyang does not support python 3.13. In general we need to see if there can be new releases for this dependency. Check with Jan, and eventually contribute if needed. Libyang-python exists but can not be shipped as a dependency without installing libyang separately... so not an alternative for now.
+- issue on spacing -> Andrea suggest that this spacing is redondant and that we should use power spectral density with a ratio stating the baudrate/spacing
+- the difference between yang and legacy for loss_coef: wthe format for loss coef per frequency is not the same. Esther to send the explanation
+- api: Renato is ready for a 0.2 release of the API
+
 ## 2026-01-21
 ### Discussions and action items
 - one issue left to answer

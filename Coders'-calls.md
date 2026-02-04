@@ -4,6 +4,12 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-02-04
+### Discussions and action items
+- old patch from Florian on fiber slope to be rebased and reviewed: especially useful for multiband case
+- esther to make a release before the 05/02 to have a dependency intiegrable into gnpy-api
+- Andrea to merge patch from giacomo and review remaining patch on --path options in transmission script 
+
 ## 2026-01-28
 ### Discussions and action items
 - oopt-gnpy-libyang does not support python 3.13. In general we need to see if there can be new releases for this dependency. Check with Jan, and eventually contribute if needed. Libyang-python exists but can not be shipped as a dependency without installing libyang separately... so not an alternative for now.

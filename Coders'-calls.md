@@ -4,6 +4,13 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-02-11
+### Discussions and action items
+- old patch from Florian on fiber slope to be rebased and reviewed: especially useful for multiband case
+- we need to update the onboarding guides on the wiki -> esther
+- We received 2 contributions wia a PR: this will follow the review process on github
+- renato explored some solution to upgrade oopt-gnpy-libyang and support python 3.13 
+
 ## 2026-02-04
 ### Discussions and action items
 - old patch from Florian on fiber slope to be rebased and reviewed: especially useful for multiband case

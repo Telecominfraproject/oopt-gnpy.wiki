@@ -3,7 +3,7 @@ Onboarding Guide
 
 The `gnpy` and `gnpy-core` projects are part of the [Open Optical Packet Transport](https://telecominfraproject.com/project/backhaul-projects/open-optical-packet-transport/) project group under the [Telecom Infra Project](https://telecominfraprojectcom). This project is lead by the Physical Layer Simulation Environment (PSE) working group.
 
-The `gnpy` and `gnpy-core` repos seek to develop high-quality, community-driven open source tools for Guassian Noise modelling of amplified optical links.
+The `gnpy` and `gnpy-core` repos seek to develop high-quality, community-driven open source tools for Gaussian Noise modelling of amplified optical links.
 
 *This is the onboarding guide for new code contributors to the `gnpy` and `gnpy-core` code repositories.*
 

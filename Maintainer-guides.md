@@ -24,12 +24,9 @@ git diff origin/master..HEAD | flake8 --diff
 
 When @jktjkt gets run over by a bus, the show should go on.
 
-### Zuul CI
+### GitHub Actions CI
 
-We're using Zuul managed by and hosted at Vexxhost.
-Support is done via tickets, currently only @jktjkt has access.
-This is our main target platform for development because it's working well with Gerrit.
-That way, we get per-patch review, and it's much less painful than dealing with GitHub PRs.
+There is no synchronisation with Gerrithub yet so all patch should run the CI on github (using temporary branch for example) and result manually reported on Gerrit.
 
 ### GitHub checks for extra CI
 

@@ -10,7 +10,7 @@ The `gnpy` and `gnpy-core` repos seek to develop high-quality, community-driven 
 Overall Philosophy
 ------------------
 
-As part of the working group developing `gnpy` and `gnpy-core`, we will:
+As part of the working group developing `oopt-gnpy`, `oopt-gnpy-api` and `oopt-gnpy-libyang`, we will:
 - deliver high quality open-source software
 - driven by a community of both optical engineering and software development experts
 - developed using industry-standard software development practices
@@ -30,17 +30,17 @@ Simplifying Assumptions
 The development process introduces a number of variables. These repositories rely on the following simplifying assumptions to reduce the number of variables in our development practice.
 
 We pledge to support *development* on the following platforms:
-- Linux (specifically, Ubuntu 16.04 LTS or equivalent)
-- OS X (specifically, El Capitan or later)
-- Windows (specifically, Windows 10 or later)
+- Linux (specifically, Ubuntu 22.04 LTS or equivalent)
+- OS X (specifically, macos-14 or later)
+- Windows (specifically, Windows 22 or later)
 
 We pledge to support *deployment* on the following platforms:
 - Linux (specifically, Ubuntu 16.04 LTS or equivalent)
 
 We require the following baseline software dependencies for development and deployment:
-- Python 3.6 (or later)
-- numpy 1.1x (or later)
-- scipy 1.x (or later)
+- Python 3.8 (<3.13)
+- numpy 1.24.4 (<2)
+- scipy 1.10.1 (<2)
 
 *We may closely track versions of Python, numpy, and scipy. We will maintain a document of potential backwards-incompatibilities.*
 
@@ -49,30 +49,39 @@ We support & encourage software dependency management via:
 
 Quick Start
 -----------
-1. Join the Telecom Infra Project as a member:
-   [http://telecominfraproject.com/apply-for-membership/](http://telecominfraproject.com/apply-for-membership/)
-2. Join the OOPT mailing list:
-   [[link needed]]
-3. Fork this repository & clone locally.
-4. Install as [outlined in the docs](https://gnpy.readthedocs.io/en/master/install.html#installing-the-python-package)
-5. Run tests to set baseline.
-6. Make code changes.
-7. Run tests & ensure all pass.
-8. Submit [patches to Gerrit](https://review.gerrithub.io/Documentation/intro-gerrit-walkthrough-github.html) (or, if you cannot do that, submit a pull request via Github).
+1. Fork this repository & clone locally.
+2. Install as [outlined in the docs](https://gnpy.readthedocs.io/en/master/install.html#installing-the-python-package)
+3. Run tests to set baseline.
+4. Make code changes.
+5. Run tests & ensure all pass.
+6. Submit [patches to Gerrit](https://review.gerrithub.io/Documentation/intro-gerrit-walkthrough-github.html) (or, if you cannot do that, submit a pull request via Github).
 
 Setting Up Your Python Environment
 ----------------------------------
 
-We *heavily* recommend the use of Anaconda for setting up your Python Environment. Anaconda is a Python distribution that includes up-to-date versions of all of the scientific computing libraries that are used in `gnpy`.
+You may use [Anaconda](http://www.anaconda.com/download/) for setting up your python Environment. However, we strongly recommend using Python virtual environments for installing gnpy. This approach isolates project dependencies and avoids conflicts between different library versions.
 
-This will greatly simplify management of your development environment, especially if you are a Windows user.
+1. Make sure you have Python 3 installed on your system
+2. Install the venv module if not already installed:
+    On Ubuntu/Debian
+    `sudo apt install python3-venv`
+    On other systems, it's typically included with Python 3
+3. Create a virtual environment:
+    Create a virtual environment named "gnpy-env"
+    `python -m venv gnpy-env`
+4. Activate the virtual environment:
+  On Windows:
+  `gnpy-env\Scripts\activate`
+  On Linux/macOS:
+  `source gnpy-env/bin/activate`
+5. Install gnpy and its dependencies with pip:
+  `pip install gnpy`
+  Or install from source code
+  `pip install -e .`
 
-To install Anaconda:
-1. Go to http://anaconda.com/downloads
-2. Download the *Python 3* version for your operating system
-3. Follow the instructions to install Anaconda
-4. (*NOTE*: On Linux and macOS, the last step of the install process will asked if you want to add Anaconda to your `$PATH`. You probably *do not* want this.)
-5. When using Anaconda for application development on Windows: use the special Anaconda Shell in your Start Menu. When using Anaconda for application development on Linux or macOS, either source the `activate` script in `anaconda/bin` or always specify the full path to the python binary you want. (See below for more details.)
+When you're done working with gnpy, you can deactivate the virtual environment:
+`deactivate`
+This method works on all operating systems and ensures a clean, isolated environment for running gnpy.
 
 Notes on PATH, PYTHONPATH and Your Python Environment (Linux, macOS only)
 -------------------------------------------------------------------------
@@ -206,7 +215,8 @@ Pull requests must satisfy the following conditions:
 - must comport with branching strategy detailed below.
 
 The following users will have the authority to approve pull requests and tag releases:
-- [Jan Kundrat](http://github.com/jktjkt) (Telecom Infra Project)
+- [Esther Le Rouzic](http://github.com/EstherLerouzic) (Orange)
+- [Andrea D'Amico](https://github.com/andreadamico) (NEC)
 
 The above set of code reviewers has been chosen to provide subject matter expertise in each area involved in `gnpy` (software development, physical simulation & modelling, and industry optical engineering.) The above set of code reviewers is subject to change.
 

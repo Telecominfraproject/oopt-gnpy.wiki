@@ -1,4 +1,4 @@
-# GNPy public workshop June 18, 2025
+# 2025 GNPy public workshop June 18
 
 ## Agenda:
 * Introduction (Arturo Mayoral, Telecom Infra Project)

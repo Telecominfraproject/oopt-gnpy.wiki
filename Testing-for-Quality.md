@@ -4,8 +4,6 @@ gnpy is a work product of the PSE-Team in TIP. The PSE team strives to meet the 
 3. It shall be avoided to expose code, examples or procedures that fail to start, produce incorrect results or run into error conditions.
 4. Code compilation and executing examples should not raise warnings
 
-Note: The develop branch of gnpy is under development and it may temporarily contain code and documentation that does not match the standards for the master branch outlined above. 
-
 Before committing the development branch into master, it's content shall be tested by code contributors and potential users. The target is to ensure that the information provided in the documentation together with the master branch is accurate and operational, meeting the quality criteria expected by the PSE-Team. A non expert user shall be able to follow the documentation step by step and execute examples and tests without difficulty. To keep the description simple, we assume a UNIX operation System and bash as a shell. We also assume that python is installed on the PC.
 
 The following tests need to be performed before committing into Master:

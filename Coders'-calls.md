@@ -4,6 +4,14 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-02-25
+### Discussions and action items
+- Florian patch rebased and waiting for review
+- new patch on cli results to be reviewed
+- API: renato is solving the *integration of GNPy v2.14 (impact on tests result.json)
+- discussion on C+L results from Hamze
+
+
 ## 2026-02-11
 ### Discussions and action items
 - old patch from Florian on fiber slope to be rebased and reviewed: especially useful for multiband case

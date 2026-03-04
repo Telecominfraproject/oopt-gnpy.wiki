@@ -4,6 +4,15 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-03-04
+### Discussions and action items
+- Florian patch: Andrea suggests to use the ref frequency from fiberparam, to define a ripple instead of a look up table and to move the code to io, so that we param only deal with one definition of loss coef per frequency
+- Raman test patch to be reviewed
+- Total loss patch: same principle: make the proper change in json io and keep parameter unchanged.
+- Renato found a bug on yang to legacy conversion for Raman fiber
+- new patch on detailed element mettrics to expose: started a review in the coders call: we think this kind of feature would better fit in cli rather than request. Review still to be done
+
+
 ## 2026-02-25
 ### Discussions and action items
 - Florian patch rebased and waiting for review

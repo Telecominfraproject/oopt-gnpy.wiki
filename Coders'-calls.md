@@ -4,6 +4,17 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-03-25
+### Discussions and action items
+- andrea to check https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/552800
+- keep this https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1208322: as a check for future changes
+- Esther to check if the reste of the MR are still relevant of not
+- @all: please try the -o added on gnpy-transmission-example, and check if produced results are fitting your needs
+- https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1233686/1: this pathc forces all gnpy json output to be compliant to Yang models
+  - one way to check compliancy : gnpy-convert-yang --validate <filename>
+  - and let's write for coders some guidelines to follow when adding a new output parameter
+- rx power penalty still under development with orange...
+
 ## 2026-03-04
 ### Discussions and action items
 - Florian patch: Andrea suggests to use the ref frequency from fiberparam, to define a ripple instead of a look up table and to move the code to io, so that we param only deal with one definition of loss coef per frequency

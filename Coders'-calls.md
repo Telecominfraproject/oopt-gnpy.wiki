@@ -4,6 +4,11 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-04-01
+### Discussions and action items
+- libyang issue with python 3.13: Renato is trying to solve this (see his branches on https://github.com/Telecominfraproject/oopt-gnpy-libyang)
+- esther to make a new tag for the API
+
 ## 2026-03-25
 ### Discussions and action items
 - andrea to check https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/552800

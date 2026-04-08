@@ -4,6 +4,12 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-04-08
+### Discussions and action items
+- libyang issue with python 3.13: Renato almost solved: need some testing with integration in gnpy on different suports
+- we prepare v 3.0. Let's start with the recent patches (https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1233685/1)
+- The new tag foe thAPI has been issued
+
 ## 2026-04-01
 ### Discussions and action items
 - libyang issue with python 3.13: Renato is trying to solve this (see his branches on https://github.com/Telecominfraproject/oopt-gnpy-libyang)

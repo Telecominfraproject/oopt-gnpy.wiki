@@ -4,11 +4,17 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-04-15
+### Discussions and action items
+- fiber  slope: andrea needs to check if values make sense
+- new bug : https://github.com/Telecominfraproject/oopt-gnpy/issues/564
+- esther to test the libyang solution locally (ubuntu) on python 3.12, 3.12, and renato also on Mac
+
 ## 2026-04-08
 ### Discussions and action items
 - libyang issue with python 3.13: Renato almost solved: need some testing with integration in gnpy on different suports
 - we prepare v 3.0. Let's start with the recent patches (https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1233685/1)
-- The new tag foe thAPI has been issued
+- The new tag for the API has been issued
 
 ## 2026-04-01
 ### Discussions and action items

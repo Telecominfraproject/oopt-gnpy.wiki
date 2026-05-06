@@ -4,6 +4,13 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-05-06
+### Discussions and action items
+- Tx receiver contribution progress by jenny
+- Renato tested on python 3.13 but there are excel issues
+- feature on tx_power requested on github
+- guidance requested on add-drop stages with variable gain amplifiers
+
 ## 2026-04-15
 ### Discussions and action items
 - fiber  slope: andrea needs to check if values make sense

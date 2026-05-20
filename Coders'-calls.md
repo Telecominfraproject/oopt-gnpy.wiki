@@ -4,6 +4,10 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-05-20
+### Discussions and action items
+- python 3.13: tests and packaging seem OK, let s make a oopt-gnpy-libyang release!
+
 ## 2026-05-06
 ### Discussions and action items
 - Tx receiver contribution progress by jenny

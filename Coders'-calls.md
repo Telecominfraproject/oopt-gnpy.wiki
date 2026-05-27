@@ -4,6 +4,15 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-05-27
+### Discussions and action items
+- Esther working on issue https://github.com/Telecominfraproject/oopt-gnpy/issues/564.
+- Esther will check openconfig definitions for the tx power range definition in Library as suggested in https://github.com/Telecominfraproject/oopt-gnpy/issues/565
+- Giusy: presentation of a possible issue on Raman formula. Will submit an MR on gerrit.
+- Renato: API moving to fastAPI! integrate some swagger/OpenAPI. Not ready yet
+- python 3.13: lets first add a boundar on master gnpy     oopt_gnpy_libyang>=0.0.14<0.1.0  before releasing.
+
+
 ## 2026-05-20
 ### Discussions and action items
 - python 3.13: tests and packaging seem OK, let s make a oopt-gnpy-libyang release!

@@ -4,6 +4,10 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-06-03
+### Discussions and action items
+- Jenny presented the progress on the receiver model integration, discussion on the penalties and ways to use the resulting total_osnr including transceiver contribution.
+
 ## 2026-05-27
 ### Discussions and action items
 - Esther working on issue https://github.com/Telecominfraproject/oopt-gnpy/issues/564.

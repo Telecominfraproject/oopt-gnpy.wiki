@@ -4,9 +4,15 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-06-17
+### Discussions and action items
+- renato patch: decrease by a factor on 10 the conversion time from yang to legacy. Esther to test speed.
+- gerrit replication on github still failing. issue is under investigation  with Arturo's help
+- Esther to push a patch on f_min breaking change 
+
 ## 2026-06-10
 ### Discussions and action items
-- we discussed about the issue on parallel links and the solution to solve it. This brought us to the way we could model connectivity (add-drop directed/contention/colored) in roadm and avoid adding toomuch complexity on the path computation engine.
+- we discussed about the issue on parallel links and the solution to solve it. This brought us to the way we could model connectivity (add-drop directed/contention/colored) in roadm and avoid adding too much complexity on the path computation engine.
 - v3 are all validated https://review.gerrithub.io/q/project:Telecominfraproject/oopt-gnpy
 - api fix to be merged and patch release to be done https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1238153
 - regarding libyang: we wait for Jan's feedback on the PR https://github.com/Telecominfraproject/oopt-gnpy-libyang/pull/5

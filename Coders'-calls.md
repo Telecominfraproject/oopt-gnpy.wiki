@@ -4,6 +4,15 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-07-01
+### Discussions and action items
+- review of patches
+   - bug in dispersion: fix: Cumulative Chromatic Dispersion directly from fiber dispersion... Andrea will add a test
+   - bug in cli: fix: bug! transmission did not consider service, andrea to review
+   - bug in science utils: feat: enhanced calculate_spontaneous_raman_scattering function in science_utils ... Andrea and Giaccomo to review
+   - old discussed change let 's start propagation on f_min: fix: start with channel[#0](https://github.com/Telecominfraproject/oopt-gnpy/issues/0)
+- We agreed to use the test_ci branch to run ci test before submission.
+
 ## 2026-06-17
 ### Discussions and action items
 - renato patch: decrease by a factor on 10 the conversion time from yang to legacy. Esther to test speed.

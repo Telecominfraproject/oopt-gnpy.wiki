@@ -4,6 +4,15 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-08-19
+### Discussions and action items
+- back from holidays!
+- review of patches
+   - bug in dispersion: fix: Cumulative Chromatic Dispersion directly from fiber dispersion... test added, be added in v3.0
+   - bug in cli: fix: bug! transmission did not consider service, reviewed, Esther to merge and make a patch release
+   - bug in science utils: feat: enhanced calculate_spontaneous_raman_scattering function in science_utils ... Andrea to review
+   - patch f_min: fix: start with channel[#0](https://github.com/Telecominfraproject/oopt-gnpy/issues/0) submitted and reviewed. will be included in v3.0
+
 ## 2026-07-01
 ### Discussions and action items
 - review of patches

@@ -4,6 +4,17 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-08-26
+### Discussions and action items
+- new patch release published v2.14.2
+- libyang: we go for the new release with Renato branch
+- patches review
+  - if possible make change for the transceiver role before 5th september, and mute the warning on the test on patch https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1241359. If this is OK and reviewed by Toru before 5th, we integrate the series into v3.0. If not this will be left for a feature release 3.x.
+  - associated to rx power range, we decided to use the tx power range to set power value of services when mode is selected: let's use the max value.
+  - patch from Jonas https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/534731 : Andrea verifies if we can drop it (second check needed).
+- new patch associated with this topic https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1246873: lets use slot_width attribute of spectral info, but raise an error if spectrum is not homogeneous. Only in the case of openroadm computation.
+
+
 ## 2026-08-19
 ### Discussions and action items
 - back from holidays!

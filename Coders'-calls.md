@@ -4,6 +4,12 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-09-02
+### Discussions and action items
+- 14/10: the call will be dedicated to discussion on variable load and empty space. Esther to prepare some slides
+- Jenny's patches to be rebased on v3, and all patches ready for v3.0
+- review of backlog item to prioritize and remove obsolete items
+
 ## 2026-08-26
 ### Discussions and action items
 - new patch release published v2.14.2

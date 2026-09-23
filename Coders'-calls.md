@@ -4,6 +4,10 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-09-23
+### Discussions and action items
+- parallel omses: the patches are ready for review. They currently target the "protection" use case. If we want to adress the capacity use case (filling on link and then the other, then we need to change the current way GNPy is working ie, separated path computation and spectrum assignment stages. Let's use one of our call to discuss that.
+
 ## 2026-09-02
 ### Discussions and action items
 - 14/10: the call will be dedicated to discussion on variable load and empty space. Esther to prepare some slides

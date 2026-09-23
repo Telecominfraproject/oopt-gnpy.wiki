@@ -6,7 +6,7 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 ## 2026-09-23
 ### Discussions and action items
-- parallel omses: the patches are ready for review. They currently target the "protection" use case. If we want to adress the capacity use case (filling on link and then the other, then we need to change the current way GNPy is working ie, separated path computation and spectrum assignment stages. Let's use one of our call to discuss that.
+- parallel omses: the patches are ready for review. They currently target the "protection" use case. If we want to adress the capacity use case (filling one link and then the other parallel one), then we need to change the current way GNPy is working ie, separated path computation and spectrum assignment stages. Let's use one of our call to discuss that.
 
 ## 2026-09-02
 ### Discussions and action items

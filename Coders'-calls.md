@@ -4,6 +4,10 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-10-14
+### Discussions and action items
+- we agreed to represent occupation on a separate file containing per channel path with its source characteristic (baudrate, ...). We assume that the equalization of those channels follows the ROADM rules (no need to describe a level of power). Then this is translated into a useable set of data in each ROADM element in GNPy , per degree as a list of channels. The actual noise modelling in empty spectrum section will be modelled per OMS (no propogation of noise across the ROADMS, as we assume this is filtered out). Esther to amend the slides to represent this.
+
 ## 2026-09-23
 ### Discussions and action items
 - parallel omses: the patches are ready for review. They currently target the "protection" use case. If we want to adress the capacity use case (filling one link and then the other parallel one), then we need to change the current way GNPy is working ie, separated path computation and spectrum assignment stages. Let's use one of our call to discuss that.

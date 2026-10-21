@@ -6,7 +6,8 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 ## 2026-10-21
 ### Discussions and action items
-- 
+- review of code
+- MCP implementation: stateful server is needed! Let's see how to implement it.
 
 ## 2026-10-14
 ### Discussions and action items

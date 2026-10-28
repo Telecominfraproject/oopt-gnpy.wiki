@@ -4,6 +4,8 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-10-28: code's call canceled
+
 ## 2026-10-21
 ### Discussions and action items
 - review of code

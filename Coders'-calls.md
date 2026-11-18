@@ -4,7 +4,9 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
-## 2026-10-28: code's call canceled
+## 2026-11-18:
+- review of patches
+- PMD values use various units in the library (user interface). We propose to introduce new parameters (with ps units only), and make the previous one obsolete but supported for a while
 
 ## 2026-10-21
 ### Discussions and action items

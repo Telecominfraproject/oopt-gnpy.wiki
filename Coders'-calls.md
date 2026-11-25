@@ -4,6 +4,11 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-11-25:
+- dark fiber: let's reserve that for non amplified links. and make that clear in the documentation
+- issue #580: Andrea will take care
+- discussion on how to integrate system margin with Q margin calculation: should be integrated on the line snr before adding transceivers noise contributions
+
 ## 2026-11-18:
 - review of patches
 - PMD values use various units in the library (user interface). We propose to introduce new parameters (with ps units only), and make the previous one obsolete but supported for a while

@@ -4,6 +4,12 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-12-02:
+- dark fiber: ready for the merge
+- parallel links: still minor bugs to resolve on several related commits (action Esther). Add Oscar as co-author.
+- support of python3.13: Renato to correct typos and wrong versions on setup of oopt-gnpy-libyang
+- next piece (before christmas): change on PMD units inputs, additional parameters for IP/WDM purpose
+
 ## 2026-11-25:
 - dark fiber: let's reserve that for non amplified links. and make that clear in the documentation
 - issue #580: Andrea will take care

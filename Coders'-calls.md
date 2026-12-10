@@ -12,7 +12,7 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 - patchset [python3.13 support](https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1252632): ready for merge
 - pull request [single ended transceivers](https://github.com/Telecominfraproject/oopt-gnpy/pull/584): assigned to Esther
 - Introducing rx power range leads to issues on ROADM drop directions. Need to correct the behaviour of target powers.
-- Discursion on EDFA element: currently element aplies gain correction due to saturation during propagation directly on the Edfa element. This changes the configured gain for the next simulation. However elements are deepcopied before any propagation, so that each element are only used once, even in case of multiple propagations. This is ensured by the request.py script. This is not a good practice to rewrite design config, and Giacomo suggested an alternative to avoid this and the deecopy of elements. 
+- Discussion on EDFA element: currently element applies gain correction due to saturation during propagation directly on the Edfa element. This changes the configured gain for the next simulation. However elements are deepcopied before any propagation, so that each element is only used once, even in case of multiple propagations. This is ensured by the request.py script. This is not a good practice to rewrite design config, and Giacomo suggested an alternative to avoid this and the deecopy of elements.
 ## 2026-12-02:
 - dark fiber: ready for the merge
 - parallel links: still minor bugs to resolve on several related commits (action Esther). Add Oscar as co-author.

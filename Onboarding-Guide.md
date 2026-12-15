@@ -1,11 +1,11 @@
 Onboarding Guide
 ================
 
-The `gnpy` and `gnpy-core` projects are part of the [Open Optical Packet Transport](https://telecominfraproject.com/project/backhaul-projects/open-optical-packet-transport/) project group under the [Telecom Infra Project](https://telecominfraprojectcom). This project is lead by the Physical Layer Simulation Environment (PSE) working group.
+The `oopt-gnpy`, `oopt-gnpy-api` and `oopt-gnpy-libyang` projects are part of the [Open Optical Packet Transport](https://telecominfraproject.com/project/backhaul-projects/open-optical-packet-transport/) project group under the [Telecom Infra Project](https://telecominfraprojectcom). This project is lead by the Physical Layer Simulation Environment (PSE) working group.
 
-The `gnpy` and `gnpy-core` repos seek to develop high-quality, community-driven open source tools for Gaussian Noise modelling of amplified optical links.
+The `oopt-gnpy`, `oopt-gnpy-api` and `oopt-gnpy-libyang` repos seek to develop high-quality, community-driven open source tools for Gaussian Noise modelling of amplified optical links.
 
-*This is the onboarding guide for new code contributors to the `gnpy` and `gnpy-core` code repositories.*
+*This is the onboarding guide for new code contributors to the `oopt-gnpy` and `oopt-gnpy-api` code repositories.*
 
 Overall Philosophy
 ------------------
@@ -30,21 +30,18 @@ Simplifying Assumptions
 The development process introduces a number of variables. These repositories rely on the following simplifying assumptions to reduce the number of variables in our development practice.
 
 We pledge to support *development* on the following platforms:
-- Linux (specifically, Ubuntu 22.04 LTS or equivalent)
-- OS X (specifically, macos-14 or later)
+- Linux (specifically, Ubuntu 22.04 LTS or later)
+- OS X (specifically, macos-15 or later)
 - Windows (specifically, Windows 22 or later)
 
-We pledge to support *deployment* on the following platforms:
-- Linux (specifically, Ubuntu 16.04 LTS or equivalent)
-
 We require the following baseline software dependencies for development and deployment:
-- Python 3.8 (<3.13)
-- numpy 1.24.4 (<2)
-- scipy 1.10.1 (<2)
+- Python >=3.11 (<3.13)
+- numpy >=2.4.1 (<3)
+- scipy >=1.16.3 (<2)
 
 *We may closely track versions of Python, numpy, and scipy. We will maintain a document of potential backwards-incompatibilities.*
 
-We support & encourage software dependency management via:
+We support software dependency management via:
 - [Anaconda](http://www.anaconda.com/download/)
 
 Quick Start

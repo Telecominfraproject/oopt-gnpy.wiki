@@ -204,10 +204,10 @@ The purpose of our repository is *not* to reflect the development process. Inste
 Pull requests must satisfy the following conditions:
 - commits must include a `Signed-off-by` line. Add it with `git commit -s`; use the name and email address configured in Git. You can configure this with the following commands
 
-  ``
+  ```sh
     git config --global user.name "Your name"
     git config --global user.email "your.email@example.com"
-  ``
+  ```
 
 - to the best of your ability, rebase into logical commits (i.e., squash commits into those which isolate individual features or changes made, rather than the development process itself. *No* "typo" commits.)
 - where possible, must transition the repository from working state to working state.

@@ -4,6 +4,11 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+## 2026-12-16:
+- gnpy-api: discussion on the CRUD functions Renato is proposing
+- Wiki page update
+
+
 ## 2026-12-09:
 - patchset [parallel_links series](https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1253304/6): missing one review.
 - patchset [Raman fix](https://review.gerrithub.io/c/Telecominfraproject/oopt-gnpy/+/1240690): almost ready: quick check needed by Andrea

@@ -4,6 +4,8 @@ Coders' backlog: https://github.com/Telecominfraproject/oopt-gnpy/issues/525
 
 # calls minutes
 
+NEXT CALL: NEXT YEAR ! 2027-01-13
+
 ## 2026-12-16:
 - gnpy-api: discussion on the CRUD functions Renato is proposing
 - Wiki page update

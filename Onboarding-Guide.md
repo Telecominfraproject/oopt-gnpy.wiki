@@ -353,3 +353,15 @@ Below are a sampling of relevant talks that you can find on PyVideo:
 - James Powell — Python Gone Bananas: Monkey Patching Isn't Monkey Business (https://www.youtube.com/watch?v=r5M_ZicS1is)
 - James Powell — The "NumPy" Approach (https://youtu.be/8jixaYxo6kA)
 - James Powell — Design Principles (https://youtu.be/bh8QVDaroYE)
+
+AI-Assisted Contributions
+-------------------------
+
+We welcome thoughtful contributions assisted by AI tools, provided you adhere to the following rules:
+
+1. **Human Accountability:** You are fully responsible for every line of code, test, and documentation you submit. Do not submit code you do not understand or have not personally tested.
+2. **No Autonomous Submissions:** Pull requests, issues, and review comments must be authored and submitted by a human. Automated or drive-by bot PRs will be closed immediately.
+3. **Disclosure:** if AI tools generated a substantial part of your change, add an “Assisted-by: <tool>” trailer to the commit. Do not list AI tools as a `Co-authored-by` commit trailer.
+4. **Licensing:** Ensure your changes do not reproduce third-party copyrighted code in a way that conflicts with this project’s license.
+5. **Keep PRs Focused:** Keep changes small, atomic, and free of boilerplate filler so maintainers can review them efficiently.
+
